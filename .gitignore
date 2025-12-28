@@ -1,0 +1,41 @@
+# Hadoop and Java
+*.jar
+*.class
+target/
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Maven
+pom.xml.tag
+pom.xml.asc
+*.pom.xml
+.m2/
+
+# Gradle
+.gradle/
+*.gradle
+
+# Logs
+*.log
+logs/
+
+# Hadoop
+.hadoop/
+.hive/
+metastore_db/
+
+# Dependencies
+dependency-reduced-pom.xml
+
+# OS
+Thumbs.db
+.env
+.env.local
